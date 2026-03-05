@@ -8,3 +8,5 @@ data_original/*
 !data_original/osv_snapshot.csv
 !data_original/ecosystems.txt
 !data_original/.gitkeep
+run_error.log
+run_error.log
