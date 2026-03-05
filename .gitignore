@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.DS_Store
+*.pyc
+
+# Raw data: ignore large dumps, keep only the small snapshot used in this milestone
+data_original/*
+!data_original/osv_snapshot.csv
+!data_original/ecosystems.txt
+!data_original/.gitkeep

@@ -1,0 +1,8 @@
+Pairwise Correlations (upper triangle)
+
+has_cve_alias vs has_cve_alias: 1.0000
+has_cve_alias vs alias_count: 0.3374
+has_cve_alias vs affected_count: 0.3756
+alias_count vs alias_count: 1.0000
+alias_count vs affected_count: 0.1429
+affected_count vs affected_count: 1.0000

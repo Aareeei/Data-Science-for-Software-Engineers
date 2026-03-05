@@ -1,0 +1,25 @@
+{
+  "dropped_all_null_columns": 0,
+  "dropped_duplicate_rows": 0,
+  "numeric_columns": [
+    "has_cve_alias",
+    "alias_count",
+    "affected_count",
+    "reference_count"
+  ],
+  "numeric_imputation_strategy": "median",
+  "numeric_cols_touched": 0,
+  "categorical_columns": [
+    "osv_id",
+    "published",
+    "modified",
+    "ecosystem",
+    "package_name"
+  ],
+  "categorical_imputation_strategy": "mode_or_unknown",
+  "categorical_cols_touched": 5,
+  "final_shape": {
+    "rows": 5000,
+    "cols": 9
+  }
+}
